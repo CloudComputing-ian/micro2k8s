@@ -1,0 +1,7 @@
+{
+  "projects": {
+    "history": "https://github.com/CloudComputing-ian/history.git",
+    "video-streaming": "https://github.com/CloudComputing-ian/video-streaming.git",
+    "db": "https://github.com/CloudComputing-ian/db.git"
+  }
+}
